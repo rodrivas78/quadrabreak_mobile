@@ -27,8 +27,7 @@ var counter = 0
 @onready var selected : AudioStreamPlayer = $SomChoosed
 
 func _ready():
-	#admob
-	#admob.initialize()
+	MobileAds.initialize()
 	selector1.input_event.connect(_on_selector1_input_event)
 	selector2.input_event.connect(_on_selector2_input_event)
 	selector3.input_event.connect(_on_selector3_input_event)

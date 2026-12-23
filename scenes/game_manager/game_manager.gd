@@ -96,6 +96,19 @@ func _ready():
 	rewarded_ad_load_callback.on_ad_failed_to_load = on_rewarded_failed_to_load
 	rewarded_ad_load_callback.on_ad_loaded = on_rewarded_loaded
 	rewarded_ad_callback.on_user_earned_reward = on_user_earned_reward
+	_init_admob_and_load_rewarded_ad()
+
+func _init_admob_and_load_rewarded_ad() -> void:
+	MobileAds.initialize()
+	if not OS.get_name() in ["Android", "iOS"]:
+		load_rewarded_ad()
+		return
+	for i in 40:
+		var status := MobileAds.get_initialization_status()
+		if status != null and not status.adapter_status_map.is_empty():
+			load_rewarded_ad()
+			return
+		await get_tree().create_timer(0.25).timeout
 	load_rewarded_ad()
 	
 func _process(delta):
