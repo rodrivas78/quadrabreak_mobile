@@ -12,7 +12,7 @@ var blocos_na_fase : int = 0
 
 #Admob
 ##### Reward #######
-const unit_id_rewarded = "ca-app-pub-3940256099942544/5224354917" # Test Rewarded ID
+const unit_id_rewarded = "ca-app-pub-3940256099942544/5224354917" # Test Rewarded ID sample
 var rewarded_ad : RewardedAd
 var rewarded_ad_load_callback := RewardedAdLoadCallback.new()
 var rewarded_ad_callback := OnUserEarnedRewardListener.new()
