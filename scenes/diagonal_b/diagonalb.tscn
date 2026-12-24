@@ -1,17 +1,20 @@
 [gd_scene load_steps=3 format=3 uid="uid://b7bqh3a1f3ev5"]
 
-[ext_resource type="Texture2D" uid="uid://cqynfgwd854hu" path="res://assets/sprites/diagonal_3.png" id="1_oa7i1"]
+[ext_resource type="Texture2D" uid="uid://b5hksb7vwxnk6" path="res://assets/sprites/diagonal_4.png" id="1_uspxv"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dk101"]
-height = 121.622
+radius = 9.192385
+height = 158.39192
 
 [node name="DiagonalB" type="StaticBody2D"]
 
 [node name="Diagonal3" type="Sprite2D" parent="."]
-position = Vector2(-3, 1)
-texture = ExtResource("1_oa7i1")
+position = Vector2(-5.749999, -4.927173)
+scale = Vector2(0.7075, 0.72059727)
+texture = ExtResource("1_uspxv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-5, -1)
-rotation = -0.785398
+position = Vector2(-7, -3)
+rotation = -0.7853982
+scale = Vector2(1.975, 0.97)
 shape = SubResource("CapsuleShape2D_dk101")
